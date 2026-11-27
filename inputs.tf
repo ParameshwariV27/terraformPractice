@@ -1,14 +1,15 @@
 variable "ami" {
-  description = "AMI ID for the EC2 instance"
   type        = string
+  description = "AMI value"
+  default     = "ami-0593d733c2fc5bd2e"
 }
-
 variable "instance_type" {
-  description = "EC2 instance type"
   type        = string
+  description = "Instance type"
+  default     = "t3.micro"
 }
-
-variable "area" {
-  description = "to mention the area :dev/stage/production"
-  type = string
+variable "cidr_blocks" {
+  type        = string
+  description = "cidr blocks"
+  default     = "10.2.0.0/16"
 }

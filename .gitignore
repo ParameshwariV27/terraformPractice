@@ -17,3 +17,8 @@ crash.log
 *.vs
 
 *.hcl
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+crash.log

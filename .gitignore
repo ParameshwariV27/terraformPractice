@@ -1,22 +1,3 @@
-# Terraform workinhg directory
-.terraform/
-
-#Terraform state files
-*.tfstate
-*.tfstate.*
-
-#Variable files 
-#*.tfvars
-
-#Crash logs
-crash.log
-
-#keys
-*.pub
-
-*.vs
-
-*.hcl
 .terraform/
 *.tfstate
 *.tfstate.*

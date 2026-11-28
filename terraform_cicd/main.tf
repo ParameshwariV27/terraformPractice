@@ -7,6 +7,7 @@ terraform {
     }
   }
 
+
   backend "s3" {
     bucket       = "terraform-state-file-245370795186-ap-south-1-an"
     key          = "myapp/terraform.tfstate"

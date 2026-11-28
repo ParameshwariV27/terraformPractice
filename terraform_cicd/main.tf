@@ -36,7 +36,7 @@ resource "aws_security_group" "sg1" {
     protocol    = "-1"
   }
   tags = {
-  Name = "sg1"
+    Name = "sg1"
   }
 }
 
@@ -45,7 +45,7 @@ resource "aws_instance" "ec2" {
   instance_type          = var.instance_type
   vpc_security_group_ids = [aws_security_group.sg1.id]
   tags = {
-  Name = "ec2"
+    Name = "ec2"
   }
 }
 
